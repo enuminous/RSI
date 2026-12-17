@@ -42,6 +42,12 @@ python -m rsi attest runs/first \
 
 Attestation **does not deploy or promote a model**. It is a human-reported record, *not* a verified independent replication. The run directory must be unmodified and the original local source checksums must still match. The CLI never calls external APIs or writes outside the requested run directory.
 
+## Successor programme: RSI-EVAL-002
+
+The next ASI-priority experiment is specified in [RSI-EVAL-002 implementation plan](docs/rsi-eval-002-implementation-plan.md) and [draft configuration](configs/rsi-eval-002-draft.json). It is a separate, not-yet-frozen successor design. It does not amend or replace RSI-SYNTH-001 v1.0.0, its archived run, or its historical results. The successor is intended to add answerable-recall and abstention safeguards, a fixed-initial-policy control, a strong conventional nonrecursive comparator, multi-seed accounting, and independently custodied confirmation data.
+
+**RSI-EVAL-002 status: DESIGN ONLY / NOT FROZEN / NOT RUN.** Numeric thresholds, the conventional comparator, independent custodian, and sealed confirmation suite remain unresolved. Do not treat the draft configuration as executable or as a preregistration.
+
 ## What is inside?
 
 | Component | Purpose | Evidence status |
