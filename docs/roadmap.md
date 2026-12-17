@@ -4,6 +4,10 @@
 
 Freeze a tiny synthetic policy task; measure a recursive hill climb, strong references and random-search null; archive all test artifacts; implement replay, source checks and review attestation. Criterion: same inputs regenerate exactly the same bytes; false promotion is blocked. Current `examples/frozen_demo` is an internal simulated demonstration.
 
+## Successor experiment — RSI-EVAL-002 (design only)
+
+The ASI programme has designated RSI-EVAL-002 as its first ASI experiment. Its implementation plan is maintained in this repository so the existing RSI codebase remains the source of truth. RSI-EVAL-002 is separate from, and does not modify, the frozen RSI-SYNTH-001 v1.0.0 protocol or archived demonstration. The draft plan adds coverage-aware usefulness metrics, fixed-initial-policy control, a strong conventional comparator, multiple seeds, resource accounting, and independent blind custody. It is **NOT FROZEN / NOT RUN**.
+
 ## Phase 1 — Real error-correction tasks (proposed)
 
 Collect a licensed, externally sourced corpus of claim-evidence conflicts from multiple domains. Split by source and time, not merely by random row. Register adjudication standards, inter-rater disagreement and abstention cost. Establish rule-based, retrieval-plus-validator, structured Bayesian, calibration and conventional sequential-learning baselines. Before evaluation, compute data requirements, expected false-alert tolerance and cost budget. **No existing Devs 2.0 approved benchmark may be silently replaced by this corpus.**
