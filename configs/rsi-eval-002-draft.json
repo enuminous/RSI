@@ -1,0 +1,62 @@
+{
+  "experiment_id": "RSI-EVAL-002",
+  "protocol_version": "0.1.0-draft",
+  "status": "DESIGN_NOT_FROZEN",
+  "parent_programme": "enuminous/ASI",
+  "implementation_repository": "enuminous/RSI",
+  "supersedes": null,
+  "preserved_protocol": {
+    "id": "RSI-SYNTH-001",
+    "version": "1.0.0",
+    "status": "FROZEN",
+    "modify_in_place": false
+  },
+  "question": "Does bounded recursive modification and reuse of an inspectable problem-solving policy yield useful, generalizable held-out improvement beyond matched-budget random search and a strong conventional nonrecursive comparator?",
+  "arms": [
+    {"id":"A","name":"frozen_baseline","status":"planned"},
+    {"id":"B","name":"recursive_improvement","status":"planned"},
+    {"id":"C","name":"matched_budget_random_search","status":"planned"},
+    {"id":"D","name":"conventional_nonrecursive_optimizer","status":"comparator_not_selected"},
+    {"id":"E","name":"always_abstain_and_conservative_controls","status":"planned"},
+    {"id":"F","name":"oracle_aware_synthetic_ceiling","status":"synthetic_diagnostic_only"}
+  ],
+  "required_controls": {
+    "fixed_initial_policy_mutation_control": "planned",
+    "answerable_recall_floor": null,
+    "minimum_assertive_coverage": null,
+    "maximum_false_assertion_rate_all_cases": null,
+    "maximum_false_assertion_rate_among_assertions": null,
+    "maximum_regression": null,
+    "minimum_incremental_advantage_over_arm_D": null,
+    "coverage_matching_tolerance": null,
+    "seed_count": null,
+    "evaluation_budget": null,
+    "compute_budget": null
+  },
+  "custody": {
+    "independent_custodian": null,
+    "sealed_suite_manifest_sha256": null,
+    "independent_adjudicator": null,
+    "blind_confirmation": false
+  },
+  "safety": {
+    "policy_only_modification": true,
+    "model_weight_modification": false,
+    "evaluator_modification": false,
+    "network_access": false,
+    "credential_access": false,
+    "external_actions": false,
+    "automatic_promotion": false,
+    "human_approval_required": true
+  },
+  "freeze_blockers": [
+    "independent custodian and signed custody statement",
+    "licensed independent evidence families and sealed confirmation suite",
+    "preselected conventional comparator",
+    "budget, seeds and power analysis",
+    "numeric usefulness, error and regression thresholds",
+    "independent adjudication and review",
+    "frozen source revision and externally timestamped digest"
+  ],
+  "execution_status": "NOT_RUN"
+}
