@@ -48,6 +48,32 @@ The next ASI-priority experiment is specified in [RSI-EVAL-002 implementation pl
 
 **RSI-EVAL-002 status: DESIGN ONLY / NOT FROZEN / NOT RUN.** Numeric thresholds, the conventional comparator, independent custodian, and sealed confirmation suite remain unresolved. Do not treat the draft configuration as executable or as a preregistration.
 
+## Case Zero — Identity-Preserving RSI
+
+**Research question:** What must remain invariant for an entity to become something else without ceasing to be itself?
+
+MillieComplex RSI now has a proposed identity-preservation research track. It extends the existing bounded strategy-improvement programme with explicit invariant contracts, transition lineage, joining/emergence experiments, and independent audit requirements. It does not claim that the current prototype possesses personal identity, consciousness, agency, or AGI.
+
+The design separates state similarity, provenance lineage, functional continuity, identity invariants, and independent recognition. A candidate's improvement cannot compensate for violating a required invariant; preserving invariants alone does not establish improvement. Both claims require their own evidence.
+
+### New specifications
+
+| Document | Purpose | Status |
+|---|---|---|
+| [Identity-Invariant RSI](docs/identity-invariant-rsi.md) | Formal model, operational invariant families, joining experiment, controls and falsification conditions | Proposed |
+| [OM-I Residual-Zero Audit Gate](docs/om1-residual-zero-audit-gate.md) | Residual definitions, independent-agent requirements, Coscentienti audit packet and bounded R=0 semantics | Proposed |
+| [Case Zero Implementation Roadmap](docs/case-zero-rsi-implementation-roadmap.md) | Staged path for contracts, lineage, stress tests, controls and external confirmation | Design |
+
+### OM-I and external verification
+
+OM-I requires disclosed datasets and provenance, frozen contradiction and scoring definitions, complete error accounting, controlled protocols, assessed agent independence, and an external audit capable of returning PASS, FAIL, or UNRESOLVED. Agreement between agents is not sufficient if shared training, data, evaluators, or other common-mode biases remain.
+
+**R=0 is domain-bounded:** every preregistered residual component must be zero under the declared formal representation and measurement procedure. Zero observed errors, statistical non-significance, and mathematical proof of zero are not interchangeable. No legal certification or completed independent Coscentienti audit is claimed.
+
+### Implementation and evidence status
+
+These documents specify the research upgrade; they do not by themselves implement new engine behavior or establish a benchmark result. The frozen RSI-SYNTH-001 v1.0.0 protocol and archived demonstration remain unchanged. RSI-EVAL-002 remains a separate successor design. The identity-invariant track is **PROPOSED / NOT IMPLEMENTED / NOT FROZEN / NOT RUN** until its schemas, code, controls, custody, thresholds, and independent review are completed.
+
 ## What is inside?
 
 | Component | Purpose | Evidence status |
