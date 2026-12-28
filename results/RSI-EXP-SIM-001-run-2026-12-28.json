@@ -1,0 +1,49 @@
+{
+  "simulation_id": "RSI-EXP-SIM-001",
+  "version": "0.1.0",
+  "execution_status": "COMPLETED",
+  "test_suite": {
+    "tests": 6,
+    "passed": 6,
+    "failed": 0,
+    "skipped": 0,
+    "command": "python -m unittest discover -s tests -v"
+  },
+  "scenario_metrics": {
+    "stable_perceptual_continuity": {
+      "steps": 3,
+      "mean_sensory_binding": 0.823333,
+      "mean_temporal_continuity": 0.662,
+      "mean_self_model_alignment": 0.966167,
+      "mean_uncertainty": 0.066917,
+      "mean_prediction_error": 0.033833
+    },
+    "attention_switch": {
+      "steps": 3,
+      "mean_sensory_binding": 0.875362,
+      "mean_temporal_continuity": 0.415,
+      "mean_self_model_alignment": 0.879667,
+      "mean_uncertainty": 0.126833,
+      "mean_prediction_error": 0.120333
+    },
+    "affective_perturbation_and_recovery": {
+      "steps": 4,
+      "mean_sensory_binding": 0.7375,
+      "mean_temporal_continuity": 0.61875,
+      "mean_self_model_alignment": 0.724325,
+      "mean_uncertainty": 0.250338,
+      "mean_prediction_error": 0.275675
+    },
+    "ambiguity_and_uncertainty": {
+      "steps": 2,
+      "mean_sensory_binding": 0.51,
+      "mean_temporal_continuity": 0.49125,
+      "mean_self_model_alignment": 0.99,
+      "mean_uncertainty": 0.455,
+      "mean_prediction_error": 0.01
+    }
+  },
+  "phenomenal_experience_status": "NOT_TESTED_NOT_INFERRED",
+  "interpretation": "Synthetic implementation behavior only. Metrics are descriptive outputs of researcher-defined equations, not evidence of phenomenal experience or validated measures of human phenomenology.",
+  "reproducibility_note": "Executed from the repository source and scenario configuration retrieved from enuminous/RSI; six supplied unit-test cases were rerun in an isolated local workspace."
+}
