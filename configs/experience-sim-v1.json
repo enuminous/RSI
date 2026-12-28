@@ -1,0 +1,159 @@
+{
+  "simulation_id": "RSI-EXP-SIM-001",
+  "version": "0.1.0",
+  "status": "PROPOSED_SYNTHETIC_SCENARIOS",
+  "scenarios": [
+    {
+      "name": "stable_perceptual_continuity",
+      "events": [
+        {
+          "channels": {
+            "vision": 0.85,
+            "audition": 0.15
+          },
+          "intensity": 0.55,
+          "novelty": 0.2,
+          "threat": 0,
+          "reward": 0.4,
+          "ambiguity": 0.1
+        },
+        {
+          "channels": {
+            "vision": 0.8,
+            "audition": 0.2
+          },
+          "intensity": 0.58,
+          "novelty": 0.1,
+          "threat": 0,
+          "reward": 0.45,
+          "ambiguity": 0.1
+        },
+        {
+          "channels": {
+            "vision": 0.82,
+            "audition": 0.18
+          },
+          "intensity": 0.56,
+          "novelty": 0.1,
+          "threat": 0,
+          "reward": 0.42,
+          "ambiguity": 0.1
+        }
+      ]
+    },
+    {
+      "name": "attention_switch",
+      "events": [
+        {
+          "channels": {
+            "vision": 0.9,
+            "audition": 0.1
+          },
+          "intensity": 0.6,
+          "novelty": 0.2,
+          "threat": 0,
+          "reward": 0.3,
+          "ambiguity": 0.1
+        },
+        {
+          "channels": {
+            "vision": 0.2,
+            "audition": 0.95
+          },
+          "intensity": 0.8,
+          "novelty": 0.9,
+          "threat": 0.2,
+          "reward": 0.2,
+          "ambiguity": 0.2
+        },
+        {
+          "channels": {
+            "vision": 0.1,
+            "audition": 0.9
+          },
+          "intensity": 0.7,
+          "novelty": 0.3,
+          "threat": 0.1,
+          "reward": 0.4,
+          "ambiguity": 0.1
+        }
+      ]
+    },
+    {
+      "name": "affective_perturbation_and_recovery",
+      "events": [
+        {
+          "channels": {
+            "interoception": 0.7,
+            "vision": 0.3
+          },
+          "intensity": 0.4,
+          "novelty": 0.1,
+          "threat": 0,
+          "reward": 0.5,
+          "ambiguity": 0.1
+        },
+        {
+          "channels": {
+            "interoception": 0.8,
+            "vision": 0.2
+          },
+          "intensity": 1,
+          "novelty": 0.8,
+          "threat": 1,
+          "reward": 0,
+          "ambiguity": 0.5
+        },
+        {
+          "channels": {
+            "interoception": 0.75,
+            "vision": 0.25
+          },
+          "intensity": 0.65,
+          "novelty": 0.2,
+          "threat": 0.2,
+          "reward": 0.3,
+          "ambiguity": 0.2
+        },
+        {
+          "channels": {
+            "interoception": 0.7,
+            "vision": 0.3
+          },
+          "intensity": 0.45,
+          "novelty": 0.1,
+          "threat": 0,
+          "reward": 0.5,
+          "ambiguity": 0.1
+        }
+      ]
+    },
+    {
+      "name": "ambiguity_and_uncertainty",
+      "events": [
+        {
+          "channels": {
+            "vision": 0.5,
+            "audition": 0.5
+          },
+          "intensity": 0.5,
+          "novelty": 0.5,
+          "threat": 0,
+          "reward": 0,
+          "ambiguity": 1
+        },
+        {
+          "channels": {
+            "vision": 0.52,
+            "audition": 0.48
+          },
+          "intensity": 0.52,
+          "novelty": 0.3,
+          "threat": 0,
+          "reward": 0.1,
+          "ambiguity": 0.8
+        }
+      ]
+    }
+  ]
+}
