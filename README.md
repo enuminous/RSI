@@ -136,3 +136,21 @@ The current toy oracle generates labels from the **same publicly known logic the
 © 2026 Matthew Chenoweth Wright. MIT license for the repository code. `CITATION.cff` provides authorship metadata; the scientific claims must be attributed only to evidence that actually exists. No prior historical MillieComplex publication, discovery date, or unique cognitive mechanism is asserted here without independently inspected source records.
 
 To publish this flat ZIP as a GitHub repository, create `RSI` and extract **its contents** into the repository root. For the optional public observatory, enable GitHub Pages from the repository root (`/`) on the intended branch; `index.html` reads its local archived JSON via relative paths. Do not treat the target URL or CI badge above as proof the repository is already online.
+
+
+## Experience-structure simulations — RSI-EXP-SIM-001
+
+The repository now includes a bounded synthetic simulation track for selected experience-like functional structures: attention, sensory binding, affect-like modulation, temporal continuity, self-model alignment, uncertainty, prediction error, and structured state reports.
+
+- Specification: [docs/experience-simulations.md](docs/experience-simulations.md)
+- Simulator: [rsi/experience.py](rsi/experience.py)
+- Scenarios: [configs/experience-sim-v1.json](configs/experience-sim-v1.json)
+- Tests: [tests/test_experience.py](tests/test_experience.py)
+
+Run the tests with `python -m unittest discover -s tests -v`. Generate a scenario report with:
+
+```bash
+python -c "from rsi.experience import run_scenarios; run_scenarios('configs/experience-sim-v1.json', 'runs/experience-sim-001.json')"
+```
+
+**Interpretation boundary:** these simulations generate researcher-defined experience-structure proxies. They do not measure or establish phenomenal experience, and generated reports are not introspective evidence. The track is synthetic and requires execution, adversarial review, frozen successor protocols, and independent validation before stronger functional claims.
