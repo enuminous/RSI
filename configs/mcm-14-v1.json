@@ -1,0 +1,40 @@
+{
+  "experiment_id": "MCM-14",
+  "version": "0.1.0",
+  "status": "DESIGN_ONLY_NOT_FROZEN_NOT_RUN",
+  "source_map_stages": 14,
+  "conditions": [
+    "BASE",
+    "REC",
+    "DISRUPT",
+    "FEEDBACK_OFF"
+  ],
+  "required_ablations": [
+    "remove_identity_constraints",
+    "remove_recursive_update",
+    "shuffle_temporal_order",
+    "remove_cross_channel_binding",
+    "fixed_state_baseline",
+    "matched_budget_nonrecursive_estimator"
+  ],
+  "observables": [
+    "state_prediction_error",
+    "identity_invariant_violations",
+    "continuity_recovery",
+    "coupling_binding_error",
+    "internal_external_correspondence",
+    "null_near_null_sign_reversal_sensitivity",
+    "nuisance_rejection",
+    "resource_use"
+  ],
+  "claim_boundary": {
+    "phenomenal_experience_status": "NOT_TESTED_NOT_INFERRED",
+    "physical_mechanism_status": "NOT_ESTABLISHED",
+    "execution_status": "NOT_RUN"
+  },
+  "notes": [
+    "The 1/72 and 0.00175 values in the source image are not adopted as validated constants.",
+    "The Boson Bridge Node is treated as an interface metaphor, not a particle-physics claim.",
+    "No composite consciousness score is permitted."
+  ]
+}
