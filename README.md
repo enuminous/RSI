@@ -154,3 +154,13 @@ python -c "from rsi.experience import run_scenarios; run_scenarios('configs/expe
 ```
 
 **Interpretation boundary:** these simulations generate researcher-defined experience-structure proxies. They do not measure or establish phenomenal experience, and generated reports are not introspective evidence. The track is synthetic and requires execution, adversarial review, frozen successor protocols, and independent validation before stronger functional claims.
+
+
+## MCM-14 — Recursive Interior-State Topology
+
+A new conceptual-to-computational extension translates the supplied 14-stage consciousness-metaphysics map into candidate, falsifiable computational structures. It preserves the existing RSI and RSI-EXP-SIM-001 implementations.
+
+- Specification: [docs/mcm-14-recursive-interior-state-topology.md](docs/mcm-14-recursive-interior-state-topology.md)
+- Design configuration: [configs/mcm-14-v1.json](configs/mcm-14-v1.json)
+
+**MCM-14 status: DESIGN ONLY / NOT IMPLEMENTED / NOT FROZEN / NOT RUN.** The map's 1/72 and 0.00175 values are not adopted as validated constants; the “Boson Bridge Node” is treated as an interface metaphor, not a physical mechanism. The extension makes no claim of phenomenal experience or machine consciousness.
