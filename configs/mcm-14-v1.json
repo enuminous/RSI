@@ -1,7 +1,7 @@
 {
   "experiment_id": "MCM-14",
   "version": "0.1.0",
-  "status": "DESIGN_ONLY_NOT_FROZEN_NOT_RUN",
+  "status": "IMPLEMENTED_SYNTHETIC_SIMULATOR_V0.1.0",
   "source_map_stages": 14,
   "conditions": [
     "BASE",
@@ -36,5 +36,14 @@
     "The 1/72 and 0.00175 values in the source image are not adopted as validated constants.",
     "The Boson Bridge Node is treated as an interface metaphor, not a particle-physics claim.",
     "No composite consciousness score is permitted."
-  ]
+  ],
+  "seeds": [
+    11,
+    23,
+    47,
+    71,
+    101
+  ],
+  "steps_per_seed": 48,
+  "execution_note": "Synthetic simulator available through python -m rsi mcm14; this config is an illustrative deterministic demonstration, not a preregistered confirmatory experiment."
 }
