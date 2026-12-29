@@ -1,4 +1,4 @@
-""""MCM-14 synthetic recursive interior-state simulator.
+"""MCM-14 synthetic recursive interior-state simulator.
 This models operational proxies only; it is not a model or test of phenomenal experience.
 """
 from __future__ import annotations
