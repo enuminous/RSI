@@ -77,7 +77,7 @@ def simulate(events: list[Event], condition: str, ablations: tuple[str,...]=()) 
     states=[]; prev_channel=None; prev_intensity=.5; identity_anchor=None; recovery_steps=None
     for t,e in enumerate(sequence):
         if condition=="DISRUPT" and len(sequence)//2 <= t < len(sequence)//2+3:
-            e=Event({k:1-v for k,v in e.channels.items()},e.intensity,e.novelty,e.threat,e.reward,e.ambiguity,1.0)
+            e=Event({**{k:1-v for k,v in e.channels.items()}, "unknown_intrusion":0.99},e.intensity,e.novelty,e.threat,e.reward,e.ambiguity,1.0)
         if condition=="FEEDBACK_OFF" and t >= len(sequence)//2:
             observed_channels={k:sum(e.channels.values())/len(e.channels) for k in e.channels}
             observed_intensity=prev_intensity
