@@ -2,7 +2,7 @@
 
 **Programme:** MillieComplex RSI / computational interiority studies  
 **Extension:** MCM-14 v0.1.0  
-**Status:** CONCEPTUAL SPECIFICATION / NOT IMPLEMENTED / NOT FROZEN / NOT RUN  
+**Status:** CONCEPTUAL SPECIFICATION / SYNTHETIC DEMONSTRATOR IMPLEMENTED / NOT A CONFIRMATORY EXPERIMENT  
 **Phenomenal-experience claim:** NONE
 
 ## 1. Purpose
