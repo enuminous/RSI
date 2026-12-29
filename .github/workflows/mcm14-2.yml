@@ -1,0 +1,27 @@
+name: MCM-14.2 synthetic measurement repair
+on:
+  push:
+    paths:
+      - 'rsi/mcm14_2.py'
+      - 'tests/test_mcm14_2.py'
+      - 'configs/mcm-14-2.json'
+      - 'rsi/cli.py'
+      - '.github/workflows/mcm14-2.yml'
+  workflow_dispatch:
+jobs:
+  synthetic-evaluation:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run full test suite
+        run: python -m unittest discover -s tests -v
+      - name: Run MCM-14.2
+        run: python -m rsi mcm14-2 --out results/MCM14-2-SIM-001.json
+      - name: Upload generated artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: MCM14-2-SIM-001
+          path: results/MCM14-2-SIM-001.json
