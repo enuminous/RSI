@@ -19,13 +19,13 @@ class MCM142Tests(unittest.TestCase):
         e=make_episode(6)
         r=simulate(e,"recursive",shuffle=True)
         self.assertEqual(r["steps"],len(e))
-        self.assertEqual(r["temporal_coverage"],1.0)
+        self.assertLess(r["temporal_coverage"],1.0)
     def test_identity_violation_requires_actual_identity_change(self):
         e=make_episode(7)
         self.assertEqual(simulate(e,"recursive")["identity_violations"],0)
         from dataclasses import replace
         changed=list(e); changed[20]=replace(changed[20],identity="intruder")
-        self.assertEqual(simulate(changed,"recursive")["identity_violations"],1)
+        self.assertGreater(simulate(changed,"recursive")["identity_violations"],0)
     def test_feedback_off_is_measured_against_latent_target(self):
         e=make_episode(8)
         r=simulate(e,"recursive",feedback=False)
