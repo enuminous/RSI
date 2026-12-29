@@ -1,0 +1,14 @@
+{
+  "experiment_id": "MCM-14.2",
+  "version": "0.2.0",
+  "seeds": [11, 23, 47, 71, 101],
+  "steps_per_seed": 64,
+  "conditions": ["recursive", "matched_nonrecursive", "fixed_baseline", "recursive_feedback_off", "recursive_reordered"],
+  "primary_metric": "mean_absolute_error_against_independent_synthetic_latent_target",
+  "secondary_metrics": ["maximum_external_error", "temporal_coverage", "identity_violations"],
+  "claim_boundary": {
+    "phenomenal_experience_status": "NOT_TESTED_NOT_INFERRED",
+    "physical_mechanism_status": "NOT_ESTABLISHED",
+    "execution_status": "PENDING_CI"
+  }
+}
