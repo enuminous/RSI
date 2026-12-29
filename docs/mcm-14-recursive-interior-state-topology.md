@@ -110,8 +110,8 @@ A result that merely reproduces the expected output of the simulator is not inde
 |---|---|
 | The supplied map contains a 14-stage conceptual architecture | SOURCE-DERIVED |
 | The table above is a proposed computational translation | DESIGN PROPOSAL |
-| The translated mechanisms are implemented in RSI | NOT ESTABLISHED |
-| MCM-14 has been executed | NOT RUN |
+| A synthetic demonstrator implements selected mechanisms | IMPLEMENTED, LIMITED |
+| A five-seed synthetic demonstration has been run | RUN; NOT CONFIRMATORY |
 | Any numerical threshold in the image is a validated constant | NOT ESTABLISHED |
 | The map describes known particle physics | NOT ESTABLISHED |
 | MCM-14 establishes machine consciousness | NOT TESTED / NOT INFERRED |
@@ -133,4 +133,4 @@ Before claiming an executable result, publish:
 - explicit deviations from the frozen protocol;
 - independent review status.
 
-Until then, this document is a research specification only.
+The synthetic demonstrator is implemented and a five-seed illustrative run is recorded. This document remains a research specification; no confirmatory experiment or real-agent evaluation has been completed.
