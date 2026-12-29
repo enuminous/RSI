@@ -13,7 +13,7 @@
   },
   "note": "Detects accidental changes only; author-controlled hashes are not a digital signature.",
   "source_hashes": {
-    "rsi/cli.py": "c321ff6ccfd50a8fe62f7c65a69223649adc64efd49b2f150b17ddb0007c14cd",
+    "rsi/cli.py": "31d3d709eaaa3d903c71afda6574b5e5f5c844821235a8b530752e3a0a657284",
     "rsi/core.py": "e5efde1857480aef26d23d58778d198e46752fda165070dbe264998cadb87985",
     "rsi/experiment.py": "3c51300d9f3ed6b144927b499393ce1828c3ce6f8deaee01b4794b02afd8c7df",
     "rsi/io.py": "02f4f28136f8653a8bf4bae96b18957da4c83d6697032f85b4eeb46e5b3fa630"
