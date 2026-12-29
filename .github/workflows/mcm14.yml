@@ -1,0 +1,26 @@
+name: MCM-14 synthetic simulator
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "rsi/mcm14.py"
+      - "tests/test_mcm14.py"
+      - "configs/mcm-14-v1.json"
+      - ".github/workflows/mcm14.yml"
+jobs:
+  simulate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+      - name: Run MCM-14 unit tests
+        run: python -m unittest discover -s tests -p 'test_mcm14.py' -v
+      - name: Run five-seed simulation
+        run: python -m rsi mcm14 --out results/MCM14-SIM-001.json
+      - name: Upload raw simulation output
+        uses: actions/upload-artifact@v4
+        with:
+          name: MCM14-SIM-001
+          path: results/MCM14-SIM-001.json
