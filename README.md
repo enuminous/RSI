@@ -164,3 +164,18 @@ A new conceptual-to-computational extension translates the supplied 14-stage con
 - Design configuration: [configs/mcm-14-v1.json](configs/mcm-14-v1.json)
 
 **MCM-14 status: SYNTHETIC DEMONSTRATOR IMPLEMENTED / NOT A CONFIRMATORY EXPERIMENT.** The simulator is in `rsi/mcm14.py`; run it with `python -m rsi mcm14 --out results/MCM14-SIM-001.json`. See [implementation and run protocol](docs/mcm-14-simulator.md), [tests](tests/test_mcm14.py), and [five-seed run summary](results/MCM14-SIM-001-summary.json). Five deterministic seeds and six ablations are included. The map's 1/72 and 0.00175 values are not adopted as validated constants; the “Boson Bridge Node” is an interface metaphor, not a physical mechanism. No phenomenal-experience or machine-consciousness claim is made.
+
+
+## MCM-14.2 — Measurement and Control Repair
+
+MCM-14.2 adds a versioned successor without modifying the original MCM-14 implementation. It introduces an explicit synthetic latent target for external-error scoring, a matched-observation nonrecursive comparator, identity-token perturbations, event-order integrity checks, and a feedback-off condition scored against the same latent target.
+
+- Protocol: [docs/mcm-14-2-protocol.md](docs/mcm-14-2-protocol.md)
+- Simulator: [rsi/mcm14_2.py](rsi/mcm14_2.py)
+- Configuration: [configs/mcm-14-2.json](configs/mcm-14-2.json)
+- Tests: [tests/test_mcm14_2.py](tests/test_mcm14_2.py)
+- Results template: [docs/mcm-14-2-results-template.md](docs/mcm-14-2-results-template.md)
+
+Run with `python -m rsi mcm14-2 --out results/MCM14-2-SIM-001.json`.
+
+**Status: IMPLEMENTED / CI EXECUTION PENDING.** These are synthetic functional measurements only. The latent target is known by construction, compute equivalence is not hardware-profiled, and no phenomenal-experience, physical-mechanism, or real-agent claim is made.
