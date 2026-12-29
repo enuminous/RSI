@@ -74,9 +74,29 @@ def command_approve(args: argparse.Namespace) -> int:
     return 0
 
 
+def command_mcm14(args: argparse.Namespace) -> int:
+    from .mcm14 import run as run_mcm14
+    result = run_mcm14(Path(args.config), Path(args.out))
+    print(json.dumps({
+        "experiment_id": result["experiment_id"],
+        "status": result["status"],
+        "seeds": len(result["results"]),
+        "conditions": ["BASE", "REC", "DISRUPT", "FEEDBACK_OFF"],
+        "ablations": len(result["ablations"]),
+        "phenomenal_experience_status": result["phenomenal_experience_status"],
+        "output": args.out,
+        "artifact_sha256": result["artifact_sha256"]
+    }, indent=2))
+    return 0
+
+
 def build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(prog="rsi", description="MillieComplex RSI research harness")
     subs = parser.add_subparsers(dest="command", required=True)
+    mcm14 = subs.add_parser("mcm14", help="Run the MCM-14 synthetic interior-state simulator")
+    mcm14.add_argument("--config", default=str(ROOT / "configs/mcm-14-v1.json"))
+    mcm14.add_argument("--out", required=True)
+    mcm14.set_defaults(func=command_mcm14)
     run = subs.add_parser("run", help="Generate frozen synthetic experiment and audit packet")
     run.add_argument("--protocol", default=str(ROOT / "configs/protocol-v1.json"))
     run.add_argument("--out", required=True)
