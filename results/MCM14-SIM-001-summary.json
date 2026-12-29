@@ -1,0 +1,66 @@
+{
+  "experiment_id": "MCM-14",
+  "version": "0.1.0",
+  "status": "SIMULATED_SYNTHETIC",
+  "run_id": "MCM14-SIM-001",
+  "seeds": [
+    11,
+    23,
+    47,
+    71,
+    101
+  ],
+  "steps_per_seed": 48,
+  "raw_artifact_sha256": "9d235f940bcdeb9b82a7c12ab9ce3c1e166ec45ec842b3b2b3544772c12951a3",
+  "condition_means": {
+    "BASE": {
+      "mean_self_model_alignment": 0.933298,
+      "mean_continuity": 0.916667,
+      "identity_invariant_violations": 0
+    },
+    "REC": {
+      "mean_self_model_alignment": 0.951646,
+      "mean_continuity": 0.921175,
+      "identity_invariant_violations": 0
+    },
+    "DISRUPT": {
+      "mean_self_model_alignment": 0.914552,
+      "mean_continuity": 0.906591,
+      "identity_invariant_violations": 15
+    },
+    "FEEDBACK_OFF": {
+      "mean_self_model_alignment": 0.8454,
+      "mean_continuity": 0.941497,
+      "identity_invariant_violations": 0
+    }
+  },
+  "selected_ablation_means": {
+    "remove_recursive_update": {
+      "mean_self_model_alignment": 0.93381,
+      "mean_continuity": 0.916667
+    },
+    "matched_budget_nonrecursive_estimator": {
+      "mean_self_model_alignment": 0.93381,
+      "mean_continuity": 0.916667
+    },
+    "remove_cross_channel_binding": {
+      "mean_binding": 0
+    },
+    "remove_identity_constraints": {
+      "identity_invariant_violations": 0
+    },
+    "fixed_state_baseline": {
+      "mean_binding": 0
+    },
+    "shuffle_temporal_order": {
+      "mean_self_model_alignment": 0.952287
+    }
+  },
+  "tests": {
+    "passed": 6,
+    "failed": 0,
+    "scope": "local standard-library unit tests"
+  },
+  "phenomenal_experience_status": "NOT_TESTED_NOT_INFERRED",
+  "interpretation": "These are outputs of researcher-authored synthetic rules and inputs. They are not independent evidence of real-agent capability, consciousness, or a physical mechanism."
+}
