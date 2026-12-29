@@ -91,7 +91,7 @@ def simulate(events: list[Event], condition: str, ablations: tuple[str,...]=()) 
             if "remove_cross_channel_binding" in ablations: binding=0.0
         pred=prev_intensity if condition in ("BASE","FEEDBACK_OFF") or "remove_recursive_update" in ablations else .7*prev_intensity+.3*observed_intensity
         pe=abs(observed_intensity-pred)
-        if condition=="BASE" or "remove_recursive_update" in ablations:
+        if condition=="BASE" or "remove_recursive_update" in ablations or "matched_budget_nonrecursive_estimator" in ablations:
             alignment=_unit(1-abs(observed_intensity-.5)); continuity=float(attended==prev_channel) if t else 0.0
         else:
             alignment=_unit(1-pe)
