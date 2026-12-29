@@ -50,8 +50,9 @@ def simulate(events: list[Event], mode: str, *, shuffle: bool = False,
                      "identity_violation":violation,"disturbance":e.disturbance})
     ordered=sorted(rows,key=lambda r:r["event_t"])
     errors=[r["abs_external_error"] for r in rows]
-    # Temporal continuity is evaluated in original event-time order, not processing order.
-    continuity=sum(1 for a,b in zip(ordered,ordered[1:]) if b["event_t"]==a["event_t"]+1)/max(1,len(ordered)-1)
+    # Processing-order integrity: fraction of adjacent processed events that advance by one timestamp.
+    # This intentionally falls when events are reordered; it is not a subjective-continuity measure.
+    continuity=sum(1 for a,b in zip(rows,rows[1:]) if b["event_t"]==a["event_t"]+1)/max(1,len(rows)-1)
     return {"mode":mode,"shuffle":shuffle,"feedback":feedback,"steps":len(rows),
             "mean_external_error":sum(errors)/len(errors),
             "max_external_error":max(errors),
