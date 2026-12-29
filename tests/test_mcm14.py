@@ -22,6 +22,13 @@ class MCM14Tests(unittest.TestCase):
         with self.assertRaises(ValueError):
             simulate(make_events(1), "REC", ("invented",))
 
+    def test_disruption_exposes_identity_boundary(self):
+        events = make_events(9, 24)
+        disrupted = simulate(events, "DISRUPT")["metrics"]
+        unconstrained = simulate(events, "DISRUPT", ("remove_identity_constraints",))["metrics"]
+        self.assertGreater(disrupted["identity_invariant_violations"], 0)
+        self.assertEqual(unconstrained["identity_invariant_violations"], 0)
+
     def test_run_and_claim_boundary(self):
         with tempfile.TemporaryDirectory() as directory:
             config = Path(directory) / "config.json"
